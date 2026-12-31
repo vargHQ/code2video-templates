@@ -1,0 +1,9 @@
+{
+  "name": "3d-explainer-short",
+  "type": "module",
+  "private": true,
+  "scripts": { "render": "bun render.ts", "preview": "bun render.ts --serve" },
+  "dependencies": { "puppeteer-core": "^24.0.0", "three": "0.186.0" },
+  "devDependencies": { "@types/bun": "latest" },
+  "peerDependencies": { "typescript": "^5" }
+}

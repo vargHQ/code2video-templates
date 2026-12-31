@@ -1,0 +1,10 @@
+node_modules
+out/*
+!out/.gitkeep
+assets/
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.png
+.DS_Store

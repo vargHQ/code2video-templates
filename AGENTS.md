@@ -21,6 +21,7 @@ vargHQ/code2video-templates is a library of code2video templates. Each top-level
 | `liquid-thorn-logo/` | any word as a black-metal chrome logo smeared by a WebGL fluid | `bun render.ts --text "WORD"` | no |
 | `card-catalog-explainer/` | 56 s explainer: wall of renders, then one request through a card catalog to the MP4; any catalog via `config.json` | `bash make.command` | no |
 | `iphone-duo-fold/` | your screens (image, screen recording, HTML, URL) on the foldable iPhone Duo, unfolding in 3D with its progressive blur; MP4 any size or transparent | `bun render.ts --screen app.png` | no |
+| `3d-explainer-short/` | 43 s vertical 3D explainer: one three.js set, a voiceover, a new picture on every spoken fact, captions, synthesized sounds; new topics via `script.txt` + `words.json` + the scene. Example: a snowman in a winter coat | `bun install && bun render.ts` | no (new voice: a few cents) |
 | `motion-studio-launch-film/` | 20 s product launch film (1920x1080, 60 fps) from real screen captures, built with @beamnxw's Opus 5.5 Motion Studio Harness: brief, style, storyboard, frame-driven camera + cursor, synthesized sound, checked render. Example: varg how to | `bun install && bun run setup && bun run render` | no |
 | `anime-jp-subtitles/` | Japanese anime captions over a video: fansub + karaoke, TV telop, tategaki, katakana SFX | `bash make.command` | no |
 | `anime-triple-split/` | manga three-panel split screen that slams in on the beat | `bash make.command` | no |
