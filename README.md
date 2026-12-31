@@ -48,6 +48,7 @@ My request: <what you want to see>
 | [`liquid-thorn-logo/`](liquid-thorn-logo/) | Any word as a black-metal chrome logo that a cursor smears with liquid (WebGL) | Bun + Chrome + ffmpeg | free, local |
 | [`card-catalog-explainer/`](card-catalog-explainer/) | A 56 s explainer: a wall of code-made videos, then one request through a card catalog to the MP4 | Bun + HyperFrames + ffmpeg | free, local |
 | [`iphone-duo-fold/`](iphone-duo-fold/) | Your screens on the foldable iPhone Duo, unfolding in 3D with its progressive-blur fold; any image, screen recording or HTML page | Bun + Chrome + ffmpeg | free, local |
+| [`3d-explainer-short/`](3d-explainer-short/) | A vertical 3D explainer short from code: one set, a voiceover, a new picture on every spoken fact, captions and sounds (example: a snowman in a winter coat) | Bun + Chrome + ffmpeg | free, local |
 | [`motion-studio-launch-film/`](motion-studio-launch-film/) | A 20 s product launch film from your real screen captures, built by Opus 5.5 with @beamnxw's Motion Studio Harness (example: varg how to) | Bun + Remotion + ffmpeg | free, local |
 | [`anime-jp-subtitles/`](anime-jp-subtitles/) | Japanese anime captions over any video: fansub + karaoke, TV telop, tategaki, katakana SFX | Python + HyperFrames + ffmpeg | free, local |
 | [`anime-triple-split/`](anime-triple-split/) | Manga three-panel split screen that slams in on the beat | Python + HyperFrames + ffmpeg | free, local |
@@ -144,6 +145,20 @@ bun render.ts --text "NOCTURNE" --size 1080x1920 --logo-only
 ```
 
 See [`liquid-thorn-logo/README.md`](liquid-thorn-logo/README.md).
+
+### `3d-explainer-short/` -- 3D explainer short
+
+<img src="https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_860dfe4ce46f.webp" width="270" alt="3D explainer short: a winter coat drops onto a snowman under an umbrella and the neighbor yells">
+
+A "what happens if" story in one three.js set: a voiceover, a new picture on every spoken fact, short captions and
+synthesized sounds. The example puts a winter coat on a snowman and explains why he lasts longer.
+
+```bash
+cd 3d-explainer-short && bun install
+bun render.ts
+```
+
+See [`3d-explainer-short/README.md`](3d-explainer-short/README.md).
 
 ### `iphone-duo-fold/` -- iPhone Duo fold
 
